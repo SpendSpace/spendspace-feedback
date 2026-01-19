@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Issues
+    url: mailto:security@spendspace.io
+    about: Please report security vulnerabilities directly via email
+  - name: Documentation
+    url: https://docs.spendspace.io
+    about: Check our documentation for help and guides
+  - name: SpendSpace Website
+    url: https://spendspace.io
+    about: Visit our main website
